@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #09090b;
+  --color-card: #18181b;
+  --color-sidebar: #09090b;
+  --color-primary: #8b5cf6;
+  --color-secondary: #c084fc;
+  --color-border: #27272a;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a1a1aa;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-text-primary font-sans antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-card border border-border rounded-2xl p-6 shadow-sm hover:shadow-md transition-all duration-300;
+}
+
+.gradient-card {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+  @apply rounded-2xl p-6 shadow-lg shadow-primary/20 transition-all duration-300;
+}
+
+.sidebar-item {
+  @apply flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-colors duration-200;
+}
+
+.sidebar-item-active {
+  @apply bg-primary text-white shadow-lg shadow-primary/20;
+}
+
+.sidebar-item-inactive {
+  @apply text-text-secondary hover:bg-white/5 hover:text-white;
+}
